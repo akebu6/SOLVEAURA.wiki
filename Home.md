@@ -1,7 +1,7 @@
 Welcome to the SOLVEAURA's wiki
 # Chapter 1: Introduction
 - [Background](https://github.com/akebu6/SOLVEAURA/wiki/1.1-Background)
-- Problem Statement
+- [Problem Statement](https://github.com/akebu6/SOLVEAURA/wiki/1.2-Problem-Statement)
 - Objectives
 - Research Questions
 - Scope
