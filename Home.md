@@ -1,0 +1,30 @@
+Welcome to the SOLVEAURA's wiki
+# Chapter 1: Introduction
+- Background
+- Problem Statement
+- Objectives
+- Research Questions
+- Scope
+- Significance
+
+# Chapter 2: Literature Review
+
+# Chapter 3: Methodology
+- Introduction
+- Research Design
+- Data Collection
+- Requirements Specifications
+- System Analysis
+- System Design
+
+# Chapter 4: Research Results and Analysis
+- Introduction
+- Data Analysis
+- Results of Study
+- Experiment Results and Analysis
+- System Implementation 
+
+# Chapter 5: Conclusion and Recommendations
+- Conclusion 
+- Recommendations
+
