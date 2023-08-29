@@ -15,7 +15,7 @@ Welcome to the SOLVEAURA's wiki
 # Chapter 3: Methodology
 - [Introduction](https://github.com/akebu6/SOLVEAURA/wiki/3.1-Introduction)
 - [Research Design](https://github.com/akebu6/SOLVEAURA/wiki/3.2-Research-Design)
-- Data Collection
+- [Data Collection](https://github.com/akebu6/SOLVEAURA/wiki/3.3-Data-Collection)
 - Requirements Specifications
 - System Analysis
 - System Design
