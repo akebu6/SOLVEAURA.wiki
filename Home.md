@@ -8,7 +8,7 @@ Welcome to the SOLVEAURA's wiki
 - [Objectives](https://github.com/akebu6/SOLVEAURA/wiki/1.3-Research-Objectives)
 - [Research Questions](https://github.com/akebu6/SOLVEAURA/wiki/Research-Questions)
 - [Scope](https://github.com/akebu6/SOLVEAURA/wiki/1.5-Scope-of-Study)
-- Significance
+- [Significance](https://github.com/akebu6/SOLVEAURA/wiki/1.6-Significance-of-Study)
 
 # Chapter 2: Literature Review
 
