@@ -25,9 +25,11 @@ Welcome to the SOLVEAURA's wiki
 - [Data Analysis](https://github.com/akebu6/SOLVEAURA/wiki/4.2-Data-Analysis)
 - [Results of Study](https://github.com/akebu6/SOLVEAURA/wiki/4.3-Results-of-Study)
 - [Experiment Results and Analysis](https://github.com/akebu6/SOLVEAURA/wiki/4.4-Experiment-Results-and-Analysis)
-- System Implementation 
+- [System Implementation](https://github.com/akebu6/SOLVEAURA/wiki/4.5-System-Implementation) 
 
 # Chapter 5: Conclusion and Recommendations
 - [Conclusion](https://github.com/akebu6/SOLVEAURA/wiki/5.1-Conclusion) 
 - [Recommendations](https://github.com/akebu6/SOLVEAURA/wiki/5.2-Recommendations)
 
+# References
+- [References List](https://github.com/akebu6/SOLVEAURA/wiki/References-List)
