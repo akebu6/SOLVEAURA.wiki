@@ -16,7 +16,7 @@ Welcome to the SOLVEAURA's wiki
 - [Introduction](https://github.com/akebu6/SOLVEAURA/wiki/3.1-Introduction)
 - [Research Design](https://github.com/akebu6/SOLVEAURA/wiki/3.2-Research-Design)
 - [Data Collection](https://github.com/akebu6/SOLVEAURA/wiki/3.3-Data-Collection)
-- Requirements Specifications
+- [Requirements Specifications](https://github.com/akebu6/SOLVEAURA/wiki/3.4-Requirements-Specification)
 - System Analysis
 - System Design
 
