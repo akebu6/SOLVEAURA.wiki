@@ -21,7 +21,7 @@ Welcome to the SOLVEAURA's wiki
 - [System Design](https://github.com/akebu6/SOLVEAURA/wiki/3.6-System-Design)
 
 # Chapter 4: Research Results and Analysis
-- Introduction
+- [Introduction](https://github.com/akebu6/SOLVEAURA/wiki/4.1-Introduction)
 - Data Analysis
 - Results of Study
 - Experiment Results and Analysis
