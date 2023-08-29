@@ -7,12 +7,16 @@
 | 5. | A platform for supporting learning process of visually impaired children | Marolt et.| N/A | 2017 | [link](https://doi.org/10.23919/MIPRO.2017.7973539) |
 | 6. | An Education Portal for Visually Impaired | Yurtay et. | N/A | 2015 | [link](https://doi.org/10.1016/j.sbspro.2015.01.271) |
 | 7. | Virtual Learning for Persons with Visual Impairment: An Exploration of Learning Platform in a Home Environment from UTH Special School in Lusaka, Zambia | Mwanza et. | N/A | 2021 | [link](https://www.ej-edu.org/index.php/ejedu/article/view/196) |
-| stuff | stuff | stuff | stuff | stuff | stuff |
-| stuff | stuff | stuff | stuff | stuff | stuff |
-| stuff | stuff | stuff | stuff | stuff | stuff |
-| stuff | stuff | stuff | stuff | stuff | stuff |
-| stuff | stuff | stuff | stuff | stuff | stuff |
-| stuff | stuff | stuff | stuff | stuff | stuff |
-| stuff | stuff | stuff | stuff | stuff | stuff |
-| stuff | stuff | stuff | stuff | stuff | stuff |
-| stuff | stuff | stuff | stuff | stuff | stuff |
+| 8. | Exploring strategies for including visually impaired students in online learning | Amponsah et. | N/A | 2022 | [link](https://doi.org/10.1007/s10639-022-11145-x) |
+| 9. | Perceptions of Students with Visual Impairments towards their Inclusion in the Faculty of Education at the University of Zambia: A Phenomenological study | Muzata et. | N/A | 2019 | [link](http://dspace.unza.zm/handle/123456789/6110) |
+| 10. | stuff | stuff | stuff | stuff | stuff |
+| 11. | stuff | stuff | stuff | stuff | stuff |
+| 12. | stuff | stuff | stuff | stuff | stuff |
+| 13. | stuff | stuff | stuff | stuff | stuff |
+| 14. | stuff | stuff | stuff | stuff | stuff |
+| 15. | stuff | stuff | stuff | stuff | stuff |
+| 16. | stuff | stuff | stuff | stuff | stuff |
+| 17. | stuff | stuff | stuff | stuff | stuff |
+| 18. | stuff | stuff | stuff | stuff | stuff |
+| 19. | stuff | stuff | stuff | stuff | stuff |
+| 20. | stuff | stuff | stuff | stuff | stuff |
