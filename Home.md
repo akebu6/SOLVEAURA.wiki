@@ -28,6 +28,6 @@ Welcome to the SOLVEAURA's wiki
 - System Implementation 
 
 # Chapter 5: Conclusion and Recommendations
-- Conclusion 
+- [Conclusion](https://github.com/akebu6/SOLVEAURA/wiki/5.1-Conclusion) 
 - Recommendations
 
