@@ -29,5 +29,5 @@ Welcome to the SOLVEAURA's wiki
 
 # Chapter 5: Conclusion and Recommendations
 - [Conclusion](https://github.com/akebu6/SOLVEAURA/wiki/5.1-Conclusion) 
-- Recommendations
+- [Recommendations](https://github.com/akebu6/SOLVEAURA/wiki/5.2-Recommendations)
 
