@@ -23,7 +23,7 @@ Welcome to the SOLVEAURA's wiki
 # Chapter 4: Research Results and Analysis
 - [Introduction](https://github.com/akebu6/SOLVEAURA/wiki/4.1-Introduction)
 - [Data Analysis'(https://github.com/akebu6/SOLVEAURA/wiki/4.2-Data-Analysis)
-- Results of Study
+- [Results of Study](v)
 - Experiment Results and Analysis
 - System Implementation 
 
