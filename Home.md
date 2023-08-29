@@ -13,7 +13,7 @@ Welcome to the SOLVEAURA's wiki
 # Chapter 2: Literature Review
 
 # Chapter 3: Methodology
-- Introduction
+- [Introduction](https://github.com/akebu6/SOLVEAURA/wiki/3.1-Introduction)
 - Research Design
 - Data Collection
 - Requirements Specifications
