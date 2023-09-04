@@ -1,4 +1,4 @@
-blah
+Continuous technological advancements are being made in the direction of bettering instructional resources to support better learning for visually impaired pupils. From the perspective of engineering design, the problem is to create systems that can convey thorough information to visually impaired pupils in a classroom. Although braille for text is very helpful, it does not adequately convey information for visual representations. Therefore, it can be difficult for pupils who are visually challenged to learn from diagrams or graphs. Globally, online education has become more popular in higher education institutions. 
+Its real and future advantages are associated with raising educational access and standards. The UN's SDG 4 agenda, which aims to guarantee inclusive, equal, and equitable lifelong education for all by the year 2030, is also seen as benefiting greatly from this approach. Unfortunately, there isn't much information available about how to engage visually impaired students (VIS) in online learning. A different approach is required to provide content and offer a better learning environment which uses voice to better help the pupils to learn.
 
-
-_Keywords_ - Visually Impaired, Mathematics Education, Educational Application, Voice-enabled Technology, Auditory Explanations, Inclusive Education, Learning Outcomes, Engagement, Career Prospects.
+_Keywords_ - Visually Impaired, Educational Access, Voice-enabled Technology, Auditory Explanations, Inclusive Education, Learning Outcomes, Engagement, UN SDG 4, Online Learning.
