@@ -1,7 +1,7 @@
 | no. | Article_name | Authors | Gap Identified | Year | Link |
 | ---- | ----------- | ------- | -------------- | -------- | ----- |
 | 1. | Toward Accessible Online-learning | Khribi | N/A | 2021 | [link](https://nafath.mada.org.qa/nafath-article/toward-accessible-online-learning-for-visually-impaired-and-blind-students/) |
-| 2. | Learning Platform for Visually Impaired Children through Artificial Intelligence and Computer Vision | Balasuriya et. | N/A | 2017 | [link](10.1109/SKIMA.2017.8294106) |
+| 2. | Learning Platform for Visually Impaired Children through Artificial Intelligence and Computer Vision | Balasuriya et. | N/A | 2017 | [link](https://doi.org/10.1109/SKIMA.2017.8294106) |
 | 3. | Design of a tactile audio gallery for VIS | Ramesh et. | N/A | 2019 | [link](https://doi.org/10.1109/SENSORS43011.2019.8956886) |
 | 4. | Design and Implementation of Vision Module for Visually Impaired People | Gatt et. | N/A | 2020 | [link](https://doi.org/10.1109/RTEICT49044.2020.9315645) |
 | 5. | A platform for supporting learning process of visually impaired children | Marolt et.| N/A | 2017 | [link](https://doi.org/10.23919/MIPRO.2017.7973539) |
