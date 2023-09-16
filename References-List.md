@@ -9,7 +9,7 @@
 | 7. | Virtual Learning for Persons with Visual Impairment: An Exploration of Learning Platform in a Home Environment from UTH Special School in Lusaka, Zambia | Mwanza et. | N/A | 2021 | [link](https://www.ej-edu.org/index.php/ejedu/article/view/196) |
 | 8. | Exploring strategies for including visually impaired students in online learning | Amponsah et. | N/A | 2022 | [link](https://doi.org/10.1007/s10639-022-11145-x) |
 | 9. | Perceptions of Students with Visual Impairments towards their Inclusion in the Faculty of Education at the University of Zambia: A Phenomenological study | Muzata et. | N/A | 2019 | [link](http://dspace.unza.zm/handle/123456789/6110) |
-| 10. | stuff | stuff | stuff | stuff | stuff |
+| 10. | Online Learning Era Neglects Blind Students' Needs | Lindsay McKenzie | N/A | 2021 | [link](https://www.insidehighered.com/news/2021/02/19/blind-students-learning-remotely-encounter-accessibility-barriers) |
 | 11. | stuff | stuff | stuff | stuff | stuff |
 | 12. | stuff | stuff | stuff | stuff | stuff |
 | 13. | stuff | stuff | stuff | stuff | stuff |
