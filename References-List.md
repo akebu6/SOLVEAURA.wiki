@@ -12,30 +12,30 @@
 | 10. | Online Learning Era Neglects Blind Students' Needs | Lindsay McKenzie | N/A | 2021 | [link](https://www.insidehighered.com/news/2021/02/19/blind-students-learning-remotely-encounter-accessibility-barriers) |
 | 11. | ICT Educational Tools and Visually Impaired Students: Different Answers to Different Accessibility Needs | Bocconi | N/A | 2007 | [link](https://link.springer.com/chapter/10.1007/978-3-540-73283-9_55) |
 | 12. | Human factor behind integrating technology into learning | Bekele | N/A | 2019 | [link](https://www.universityworldnews.com/post.php?story=20190611082122482) |
-| 13. | stuff | stuff | stuff | stuff | stuff |
-| 14. | stuff | stuff | stuff | stuff | stuff |
-| 15. | stuff | stuff | stuff | stuff | stuff |
-| 16. | stuff | stuff | stuff | stuff | stuff |
-| 17. | stuff | stuff | stuff | stuff | stuff |
-| 18. | stuff | stuff | stuff | stuff | stuff |
-| 19. | stuff | stuff | stuff | stuff | stuff |
-| 20. | stuff | stuff | stuff | stuff | stuff |
-| 21. | stuff | stuff | stuff | stuff | stuff |
-| 22. | stuff | stuff | stuff | stuff | stuff |
-| 23. | stuff | stuff | stuff | stuff | stuff |
-| 24. | stuff | stuff | stuff | stuff | stuff |
-| 25. | stuff | stuff | stuff | stuff | stuff |
-| 26. | stuff | stuff | stuff | stuff | stuff |
-| 27. | stuff | stuff | stuff | stuff | stuff |
-| 28. | stuff | stuff | stuff | stuff | stuff |
-| 29. | stuff | stuff | stuff | stuff | stuff |
-| 30. | stuff | stuff | stuff | stuff | stuff |
-| 31. | stuff | stuff | stuff | stuff | stuff |
-| 32. | stuff | stuff | stuff | stuff | stuff |
-| 33. | stuff | stuff | stuff | stuff | stuff |
-| 34. | stuff | stuff | stuff | stuff | stuff |
-| 35. | stuff | stuff | stuff | stuff | stuff |
-| 36. | stuff | stuff | stuff | stuff | stuff |
+| 13. | 3D Printing and Service Learning: Accessible Open Educational Resources for Students with Visual Impairment | B. Stone | N/A | 2020 | [link](https://eric.ed.gov/?id=EJ1286477) |
+| 14. | Tutoring Math Platform Accessible for Visually Impaired People | Maćkowski | N/A | 2018 | [link](https://doi.org/10.1016/j.compbiomed.2017.06.003) |
+| 15. | On the accessibility of Moodle 2 by visually impaired users, with a focus on mathematical content | Armano | N/A | 2017 | [link](https://doi.org/10.1007/s10209-017-0546-8) |
+| 16. | Method and Tools to Supporting Math Learning in Inclusive Education of Blind Students | Maćkowski | N/A | 2023 | [link](https://doi.org/10.1007/978-3-031-32883-1_4) |
+| 17. | Multimedia platform for mathematics’ interactive learning accessible to blind people | Maćkowski | N/A | 2018 | [link](https://link.springer.com/article/10.1007/s11042-017-4526-z) |
+| 18. | A Multimodal Platform to Teach Mathematics to Students with Vision-Impairment | Chapman | N/A | 2021 | [link](https://doi.org/10.1007/978-3-030-78095-1_10) |
+| 19. | MathSpeak: a non-ambiguous language for audio rendering of MathML | Leas | N/A | 2018 | [link](https://doi.org/10.1504/IJLT.2018.091609) |
+| 20. | Mathematics in Inclusive Education of Blind Students in Secondary Schools in the Czech Republic | Regec | N/A | 2015 | [link](https://doi.org/10.1016/j.sbspro.2015.01.1136) |
+| 21. | MyA+ Math: Teaching Math to Students with Vision Impairment | Chapman | N/A | 2020 | [link](https://doi.org/10.1007/978-3-030-49108-6_15) |
+| 22. | Process-Driven Math: An Auditory Method of Mathematics Instruction and Assessment for Students who Are Blind or Have Low Vision | Gulley | N/A | 2017 | [link](https://doi.org/10.1177/0145482X1711100507) |
+| 23. | Technologies Used in the Study of Advanced Mathematics by Students who Are Visually Impaired in Classrooms: Teachers’ Perspectives | Pogrund | N/A | 2015 | [link](https://doi.org/10.1177/0145482X1510900403) |
+| 24. | The Challenges of Adopting M-Learning Assistive Technologies for Visually Impaired Learners in Higher Learning Institution in Tanzania | Kamaghe | N/A | 2020 | [link](http://dspace.nm-aist.ac.tz/handle/20.500.12479/983) |
+| 25. | Mobile learning as alternative to assistive technology devices for special needs students | Jalal | N/A | 2017 | [link](https://doi.org/10.1007/s10639-015-9462-9) |
+| 26. | Making sense of movement in embodied design for mathematics learning | Bakker | N/A | 2016 | [link](https://cognitiveresearchjournal.springeropen.com/articles/10.1186/s41235-016-0034-3) |
+| 27. | Enablers and disablers to academic success of students with visual impairment: A 10-year literature disclosure, 2007–2017 | Simui | N/A | 2018 | [link](https://doi.org/10.1177/0264619617739932) |
+| 28. | Developing an inclusive learning environment for students with visual impairment in higher education: progressive mutual accommodation and learner experiences in the United Kingdom | Keil | N/A | 2016 | [link](https://doi.org/10.1080/08856257.2016.1254971) |
+| 29. | CHALLENGES FACED BY STUDENTS WITH VISUAL IMPAIRMENTS WHEN LEARNING PHYSICS IN REGULAR SECONDARY SCHOOLS | Maindi | N/A | 2018 | [link](http://www.eajournals.org/wp-content/uploads/Challenges-Faced-by-Students-with-Visual-Impairments-When-Learning-Physics-in-Regular-Secondary-Schools.pdf) |
+| 30. | Challenges faced by learners with visual impairment while learning science practical’s in an inclusive classroom: Theoretical framework and conceptual framework | Mubanga | N/A | 2019 | [link](https://wwjmrd.com/upload/challenges-faced-by-learners-with-visual-impairment-while-learning-science-practicals-in-an-inclusive-classroom-theoretical-framework-and-conceptual-framework_1547018964.pdf) |
+| 31. | Experiences of visually impaired students in higher education: bodily perspectives on inclusive education | Heidi | N/A | 2016 | [link](https://doi.org/10.1080/09687599.2016.1158092) |
+| 32. | Trends in prevalence of blindness and distance and near vision impairment over 30 years: an analysis for the Global Burden of Disease Study | Flaxman | N/A | 2020 | [link](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(20)30425-3/fulltext) |
+| 33. | Map Learning with a 3D Printed Interactive Small-Scale Model: Improvement of Space and Text Memorization in Visually Impaired Students | Giraudi | N/A | 2017 | [link](https://www.frontiersin.org/articles/10.3389/fpsyg.2017.00930/full) |
+| 34. | MapSense: Multi-Sensory Interactive Maps for Children Living with Visual Impairments | Brule | N/A | 2017 | [link](https://doi.org/10.1145/2858036.2858375) |
+| 35. | Incorporating effective e-learning principles to improve student engagement in middle-school mathematics | Baker | N/A | 2015 | [link](https://link.springer.com/article/10.1186/s40594-015-0028-6) |
+| 36. | Visualizing for the Non-Visual: Enabling the Visually Impaired to Use Visualization | Choi | N/A | 2019 | [link](https://doi.org/10.1111/cgf.13686) |
 | 37. | stuff | stuff | stuff | stuff | stuff |
 | 38. | stuff | stuff | stuff | stuff | stuff |
 | 39. | stuff | stuff | stuff | stuff | stuff |
