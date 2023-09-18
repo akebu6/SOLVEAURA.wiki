@@ -36,22 +36,22 @@
 | 34. | MapSense: Multi-Sensory Interactive Maps for Children Living with Visual Impairments | Brule | N/A | 2017 | [link](https://doi.org/10.1145/2858036.2858375) |
 | 35. | Incorporating effective e-learning principles to improve student engagement in middle-school mathematics | Baker | N/A | 2015 | [link](https://link.springer.com/article/10.1186/s40594-015-0028-6) |
 | 36. | Visualizing for the Non-Visual: Enabling the Visually Impaired to Use Visualization | Choi | N/A | 2019 | [link](https://doi.org/10.1111/cgf.13686) |
-| 37. | stuff | stuff | stuff | stuff | stuff |
-| 38. | stuff | stuff | stuff | stuff | stuff |
-| 39. | stuff | stuff | stuff | stuff | stuff |
-| 40. | stuff | stuff | stuff | stuff | stuff |
-| 41. | stuff | stuff | stuff | stuff | stuff |
-| 42. | stuff | stuff | stuff | stuff | stuff |
-| 43. | stuff | stuff | stuff | stuff | stuff |
-| 44. | stuff | stuff | stuff | stuff | stuff |
-| 45. | stuff | stuff | stuff | stuff | stuff |
-| 46. | stuff | stuff | stuff | stuff | stuff |
-| 47. | stuff | stuff | stuff | stuff | stuff |
-| 48. | stuff | stuff | stuff | stuff | stuff |
-| 49. | stuff | stuff | stuff | stuff | stuff |
-| 50. | stuff | stuff | stuff | stuff | stuff |
-| 51. | stuff | stuff | stuff | stuff | stuff |
-| 52. | stuff | stuff | stuff | stuff | stuff |
-| 53. | stuff | stuff | stuff | stuff | stuff |
-| 54. | stuff | stuff | stuff | stuff | stuff |
-| 55. | stuff | stuff | stuff | stuff | stuff |
+| 37. | Effective Methods for Delivering Mathematics Instruction to Students with Visual Impairments | Brawand | N/A | 2016 | [link](https://nfb.org/images/nfb/publications/jbir/jbir16/jbir060101.html) |
+| 38. | Visually impaired student-teachers’ knowledge and use of basic assistive technology tools for mathematics | Ali | N/A | 2021 | [link](https://files.eric.ed.gov/fulltext/EJ1324075.pdf) |
+| 39. | Digital learning in mathematics for students with severe visual impairment: A systematic review | Oliv | N/A | 2019 | [link](https://doi.org/10.1177/0264619619876975) |
+| 40. | Assistive technology for the inclusion of students with disabilities: a systematic review | Martínez | N/A | 2022 | [link](https://link.springer.com/article/10.1007/s11423-022-10127-7) |
+| 41. | Factors influencing the process of learning mathematics among visually impaired and blind people | Maćkowski | N/A | 2019 | [link](https://doi.org/10.1016/j.compbiomed.2018.10.025) |
+| 42. | Smartphones-Based Assistive Technology: Accessibility Features and Apps for People with Visual Impairment, and its Usage, Challenges, and Usability Testing | Manna | N/A | 2022 | [link](https://www.tandfonline.com/doi/full/10.2147/OPTO.S336361) |
+| 43. | A Systematic Review on Inclusive Education of Students with Visual Impairment | Hisae | N/A | 2020 | [link](https://doi.org/10.3390/educsci10110346) |
+| 44. | “I seriously wanted to opt for science, but they said no”: visual impairment and higher education in India | Palan | N/A | 2020 | [link](https://doi.org/10.1080/09687599.2020.1739624) |
+| 45. | Tactile Materials in Practice: Understanding the Experiences of Teachers of the Visually Impaired | Lawson | N/A | 2022 | [link](https://doi.org/10.1145/3508364) |
+| 46. | Towards Devising a Low-cost and Easy-to-use Arithmetic Learning Framework for Economically Less-privileged Visually Impaired Children | CHAKRABORTY | N/A | 2018 | [link](https://doi.org/10.1145/3265756) |
+| 47. | TanMath: A Tangible Math Application to support children with visual impairment to learn basic Arithmetic | Soto | N/A | 2017 | [link](https://doi.org/10.1145/3056540.3064964) |
+| 48. | Assistive Technology in Mathematics Learning for Visually Impaired Students | Daroni | N/A | 2018 | [link](DOI: 10.24042/tadris.v3i1.2406) |
+| 49. | A comparative Analysis of ICT Tools and the Mathematical Education of Blind and Visually Impaired people in Ireland, Poland, the Netherlands, and Neighbouring Countries | Fitzpatrick | N/A | 2018 | [link](https://doras.dcu.ie/24725/1/O1_Report_EN.pdf) |
+| 50. | An investigation into high school mathematics teachers and inclusive education for students with visual impairments | Baykaldı | N/A | 2023 | [link](https://doi.org/10.1177/02646196231175327) |
+| 51. | What Mathematical Images Are in a Typical Mathematics Textbook? Implications for Students with Visual Impairments | Emerson | N/A | 2018 | [link](https://doi.org/10.1177/0145482X1811200103) |
+| 52. | TRENDS AND CHALLENGES IN THE WORLD OF THE BLIND FOR EDUCATION IN MATHEMATICS | Vandana | N/A | 2022 | [link](http://journalppw.com/) |
+| 53. | Mathematics and Statistics | Soiffer | N/A | 2019 | [link](https://doi.org/10.1007/978-1-4471-7440-0_23) |
+| 54. | An Exploratory Study of Reading Mathematical Expressions by Braille Readers | Doorman | N/A | 2019 | [link](https://doi.org/10.1177/0145482X18822024) |
+| 55. | Multimodal interface for working with algebra: Interaction between the Sighted and the Non Sighted | Flores | N/A | 2014 | [link](https://link.springer.com/chapter/10.1007/978-3-319-08596-8_94) |
