@@ -47,7 +47,7 @@
 | 45. | Tactile Materials in Practice: Understanding the Experiences of Teachers of the Visually Impaired | Lawson | N/A | 2022 | [link](https://doi.org/10.1145/3508364) |
 | 46. | Towards Devising a Low-cost and Easy-to-use Arithmetic Learning Framework for Economically Less-privileged Visually Impaired Children | CHAKRABORTY | N/A | 2018 | [link](https://doi.org/10.1145/3265756) |
 | 47. | TanMath: A Tangible Math Application to support children with visual impairment to learn basic Arithmetic | Soto | N/A | 2017 | [link](https://doi.org/10.1145/3056540.3064964) |
-| 48. | Assistive Technology in Mathematics Learning for Visually Impaired Students | Daroni | N/A | 2018 | [link](DOI: 10.24042/tadris.v3i1.2406) |
+| 48. | Assistive Technology in Mathematics Learning for Visually Impaired Students | Daroni | N/A | 2018 | [link](https://DOI:10.24042/tadris.v3i1.2406) |
 | 49. | A comparative Analysis of ICT Tools and the Mathematical Education of Blind and Visually Impaired people in Ireland, Poland, the Netherlands, and Neighbouring Countries | Fitzpatrick | N/A | 2018 | [link](https://doras.dcu.ie/24725/1/O1_Report_EN.pdf) |
 | 50. | An investigation into high school mathematics teachers and inclusive education for students with visual impairments | Baykaldı | N/A | 2023 | [link](https://doi.org/10.1177/02646196231175327) |
 | 51. | What Mathematical Images Are in a Typical Mathematics Textbook? Implications for Students with Visual Impairments | Emerson | N/A | 2018 | [link](https://doi.org/10.1177/0145482X1811200103) |
