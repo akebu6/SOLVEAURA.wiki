@@ -51,7 +51,7 @@
 | 49. | A comparative Analysis of ICT Tools and the Mathematical Education of Blind and Visually Impaired people in Ireland, Poland, the Netherlands, and Neighbouring Countries | Fitzpatrick | N/A | 2018 | [link](https://doras.dcu.ie/24725/1/O1_Report_EN.pdf) |
 | 50. | An investigation into high school mathematics teachers and inclusive education for students with visual impairments | Baykaldı | N/A | 2023 | [link](https://doi.org/10.1177/02646196231175327) |
 | 51. | What Mathematical Images Are in a Typical Mathematics Textbook? Implications for Students with Visual Impairments | Emerson | N/A | 2018 | [link](https://doi.org/10.1177/0145482X1811200103) |
-| 52. | TRENDS AND CHALLENGES IN THE WORLD OF THE BLIND FOR EDUCATION IN MATHEMATICS | Vandana | N/A | 2022 | [link](http://journalppw.com/) |
+| 52. | TRENDS AND CHALLENGES IN THE WORLD OF THE BLIND FOR EDUCATION IN MATHEMATICS | Vandana | N/A | 2022 | [link](https://journalppw.com/index.php/jpsp/article/view/3164) |
 | 53. | Mathematics and Statistics | Soiffer | N/A | 2019 | [link](https://doi.org/10.1007/978-1-4471-7440-0_23) |
 | 54. | An Exploratory Study of Reading Mathematical Expressions by Braille Readers | Doorman | N/A | 2019 | [link](https://doi.org/10.1177/0145482X18822024) |
 | 55. | Multimodal interface for working with algebra: Interaction between the Sighted and the Non Sighted | Flores | N/A | 2014 | [link](https://link.springer.com/chapter/10.1007/978-3-319-08596-8_94) |
